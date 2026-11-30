@@ -51,22 +51,17 @@ git clone https://github.com/antocci/ab-test-review.git
 - "We want to test a new onboarding flow — is it worth a test, and how should we set it up?"
 - "Help me finish this design doc, the power section is empty"
 
-## How it was checked
+## Known limits
 
-The skill was run on eight real design docs and readouts (product tests, credit-risk tests, an AI voice test) on three Claude models, and the reviews were compared with an independent reading of the documents. Three documents were checked by hand in full. Idea and design-help modes and activation were checked on made-up prompts.
-
-Known limits:
-
-- Models occasionally misquote a number from a chart or table. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding. In the evaluation this happened mostly on the smallest model tested, which also prioritised findings less well than the larger ones.
-- On a document that contradicts itself, models may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
+- Models occasionally misquote a number from a chart or table. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding. Smaller models do this more often and also prioritise findings less well.
+- On a document that contradicts itself, runs may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
 - The length limits are followed loosely: reviews run to about 1,000 words in total, with the summary around 180.
-- No test document in the evaluation set earned the top verdict, so the bar for "ready" is not yet calibrated against a document known to be good.
 
 ## Background
 
 The idea came from the [ml-system-design-review](https://github.com/ML-SystemDesign/MLSystemDesign/tree/main/skills) skill by Valerii Babushkin and Arseny Kravchenko: a skill that reviews a design document the way an experienced colleague would. This one applies the same idea to A/B tests. The structure has since diverged — there is no gradecard here, and the verdict comes from the findings.
 
-The vocabulary and the core concepts (sample ratio mismatch, guardrail metrics, Twyman's law, triggering, novelty effects) follow *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu, which is the reference to read for the reasoning behind them. The skill is not a summary of the book: a good part of its checks came from running it on real documents and fixing what it missed.
+The vocabulary and the core concepts (sample ratio mismatch, guardrail metrics, Twyman's law, triggering, novelty effects) follow *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu, which is the reference to read for the reasoning behind them. The skill is not a summary of the book: a good part of its checks came from testing it and fixing what it missed.
 
 ## License
 
