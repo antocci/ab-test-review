@@ -32,6 +32,11 @@ Use this to find what could make the test give a confident wrong answer. Check t
 - The outcome has had time to mature for every unit counted; late entrants are truncated consistently.
 - Nothing external hit the arms asymmetrically (release, outage, campaign, holiday).
 
+**Proxy metrics**
+- Deciding on a proxy is legitimate when the business outcome cannot be detected at a feasible sample size (money collected after a change of wording, retention after a small UI tweak). Before recommending that a test "measure the real outcome", estimate what effect on it this sample could detect and whether the treatment could plausibly produce one. If not, do not ask for it as a success criterion.
+- When the decision rests on a proxy, look for three things instead: the doc says so plainly; there is some evidence the proxy tracks the outcome (history, a prior test); and the outcome is still reported with its interval as a bound on large harm.
+- The treatment can break the link between proxy and outcome: more promises that are kept less often, more clicks that convert less, more sign-ups that churn faster. Ask for the conversion from proxy to outcome by arm as a diagnostic.
+
 **Analysis**
 - Fixed-horizon or sequential — stated in advance and followed. Stopping early on a good p-value under a fixed-horizon plan invalidates the result.
 - Variance is computed at the randomization unit. Page-view or order-level tests on user-level randomization, and ratio metrics, need the delta method, bootstrap, or user-level aggregation.
