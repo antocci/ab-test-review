@@ -61,7 +61,7 @@ The skill was run on eight real design docs and readouts (product tests, credit-
 
 Known limits:
 
-- Models occasionally misread a number from a chart or screenshot. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding.
+- Models occasionally misquote a number from a chart or table. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding. In the evaluation this happened mostly on the smallest model tested, which also prioritised findings less well than the larger ones.
 - On a document that contradicts itself, models may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
 - The length limits are followed loosely: reviews run to about 1,000 words in total, with the summary around 180.
 - No test document in the evaluation set earned the top verdict, so the bar for "ready" is not yet calibrated against a document known to be good.

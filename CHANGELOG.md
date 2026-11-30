@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Number check now requires recomputing any quoted change from the two values quoted.
+
 ## 1.0.0
 
 First stable version. The modes, the verdict scale, and the output format are now considered fixed.

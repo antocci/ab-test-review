@@ -62,7 +62,7 @@ The test for every sentence: could the author carry out the fix without it? If y
 
 **Generic gaps are not main findings.** "No SRM check planned" or "no peeking policy stated" belongs under Minor unless something specific in this test makes it likely to bite. Main findings are problems of this test, not items missing from a template.
 
-**Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. A review that misquotes the document loses the author's trust in the rest of it.
+**Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. Whenever you quote two values and the change between them, compute the change from those two values yourself — do not copy a percentage from a nearby column. A review that misquotes the document loses the author's trust in the rest of it.
 
 **Results reviews.** Gaps in the original design that no longer change anything (no stopping rule for a test that has finished) are not findings. Collect them in one last line: "For the next test: …".
 
