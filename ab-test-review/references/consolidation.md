@@ -9,7 +9,7 @@ Only when the user asks for it in their own words. Two ways in:
 - **The user brings the reviews.** They attach or paste two or more reviews of one test, with the document, and ask to combine, reconcile, or compare them.
 - **The user asks for several runs.** They ask for a thorough or multi-run review: "run it three times and merge", "do a thorough review", "review this in several passes".
 
-A plain "review this test" is a single review. Do not start several runs on your own judgment, however important the test looks, and do not append an offer to do so to every review.
+A plain "review this test" is a single review. Do not start several runs on your own judgment, however important the test looks. "Look at this very carefully, it matters" is still a request for one review — do it, and mention in one closing line that a multi-run review is available.
 
 ## Running several passes
 

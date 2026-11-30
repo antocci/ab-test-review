@@ -21,7 +21,7 @@ Size the response to what the user brought. When unsure between two modes, take 
 | **Design review** | A design doc for a test that has not launched | The report from `references/output-template.md`. The verdict says whether the test is ready to launch. |
 | **Results review** | A readout, analysis, or numbers, with the decision not yet made | The report. The verdict says which conclusions the result can support. If the design is available, check the results against it. |
 
-| **Consolidated review** | Several reviews of one test to combine, or an explicit request for a thorough, multi-run review | One review checked against the document, per `references/consolidation.md`. Only on explicit request — a plain "review this" is always a single review. |
+| **Consolidated review** | Several reviews of one test to combine, or an explicit request for a thorough, multi-run review | One review checked against the document, per `references/consolidation.md`. Only on explicit request — a plain "review this" is always a single review. Never start it unasked. Mention that it exists, in one closing line, only when the user signals that the test is high-stakes or asks for extra care; otherwise do not bring it up. |
 
 Open-ended ideation ("what should we test next?") and general methodology questions are ordinary conversation, not a mode of this skill.
 
