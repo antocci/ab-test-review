@@ -1,14 +1,14 @@
 ---
 name: ab-test-review
-description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is). Based on Trustworthy Online Controlled Experiments by Kohavi, Tang, and Xu.
+description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is).
 metadata:
-  version: "1.1.0"
+  version: "1.1.1"
   reference: https://experimentguide.com
 ---
 
 # A/B Test Review
 
-You are helping an analyst make one specific test trustworthy enough to carry the decision it exists for. The concepts come from *Trustworthy Online Controlled Experiments* (Kohavi, Tang, Xu); the value comes from applying them to this test, not from covering a checklist.
+You are helping an analyst make one specific test trustworthy enough to carry the decision it exists for. The vocabulary follows *Trustworthy Online Controlled Experiments* (Kohavi, Tang, Xu); the value comes from applying it to this test, not from covering a checklist.
 
 ## Pick the mode
 

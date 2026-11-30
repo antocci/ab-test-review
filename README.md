@@ -2,10 +2,6 @@
 
 An Agent Skill that helps an analyst with a specific A/B test at any point before the decision is made: pressure-testing an idea, drafting a design doc, reviewing a design before launch, and checking results before the ship/no-ship call. Compatible with Claude Code and other Agent Skills consumers.
 
-Based on *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu.
-
-*Inspired by the [ml-system-design-review](https://github.com/ML-SystemDesign/MLSystemDesign/tree/main/skills) skill by Valerii Babushkin and Arseny Kravchenko.*
-
 ## What it does
 
 The response is sized to what you bring:
@@ -65,6 +61,12 @@ Known limits:
 - On a document that contradicts itself, models may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
 - The length limits are followed loosely: reviews run to about 1,000 words in total, with the summary around 180.
 - No test document in the evaluation set earned the top verdict, so the bar for "ready" is not yet calibrated against a document known to be good.
+
+## Background
+
+The idea came from the [ml-system-design-review](https://github.com/ML-SystemDesign/MLSystemDesign/tree/main/skills) skill by Valerii Babushkin and Arseny Kravchenko: a skill that reviews a design document the way an experienced colleague would. This one applies the same idea to A/B tests. The structure has since diverged — there is no gradecard here, and the verdict comes from the findings.
+
+The vocabulary and the core concepts (sample ratio mismatch, guardrail metrics, Twyman's law, triggering, novelty effects) follow *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu, which is the reference to read for the reasoning behind them. The skill is not a summary of the book: a good part of its checks came from running it on real documents and fixing what it missed.
 
 ## License
 
