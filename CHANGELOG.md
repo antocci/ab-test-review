@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- A concern the document itself gives grounds for is a finding (conditional if needed), not a question; questions are for things the material gives no sign of.
+
 ## 1.2.0
 
 - Findings are written for a reader who has to act: plain-language consequence first, and a fix that gives the wording and the number, with options where the author must choose.

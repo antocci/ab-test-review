@@ -56,7 +56,7 @@ The test for every sentence: could the author carry out the fix without it? If y
 - The fix is the thing to do tomorrow, not a direction to think in. Where the document needs new wording, give the wording, with a number in it: "ship only if the lower bound of the 95% interval for the difference is above −2 pp", not "set a margin and test against the interval".
 - When the fix depends on a choice only the author can make, offer two or three options and what each costs, instead of leaving the choice unstated.
 - If you had to write "and" between two different problems, they are two findings. Two rules that fail for opposite reasons are not one finding.
-- A concern that rests entirely on a fact you do not know, with nothing in the material suggesting it is true, is a question for the authors, not a finding.
+- A concern goes to questions for the authors only when nothing in the material points to it — you are asking because you cannot tell. When the document itself shows the reason for concern (two differently named scenario versions, a figure that does not add up, a step described two ways), it is a finding, conditional if its severity depends on what the authors confirm.
 
 **Size.** Detail about five findings, most important first. One root cause is one finding; do not pack several separate problems into one to fit. Two things override the limit:
 - Every top-level finding (blocks launch / invalidates) is listed and detailed, however many there are.
