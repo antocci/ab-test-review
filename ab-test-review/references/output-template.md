@@ -54,7 +54,13 @@ The test for every sentence: could the author carry out the fix without it? If y
 
 **Language.** Write everything in the language the user is working in — headings, labels, level names, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
 
-**Evidence.** Every entry in the details points to where in the material it comes from. Recomputations that merely confirm the document go in the "Reviewed" line ("sizing table reproduces"), not in a finding.
+**Evidence.** Every entry in the details points to where in the material it comes from. Recomputations that merely confirm the document go in the "Reviewed" line, not in a finding.
+
+**The "Reviewed" line.** Two sentences at most: what was read and what could not be, then what was recomputed and whether it matched ("sizing table and all MDEs reproduce"). Do not list each recomputed figure.
+
+**Consistency.** The top fix, the findings, and their fixes must agree with each other: do not recommend in one place what another place argues against. A fix is one action, two at most.
+
+**Generic gaps are not main findings.** "No SRM check planned" or "no peeking policy stated" belongs under Minor unless something specific in this test makes it likely to bite. Main findings are problems of this test, not items missing from a template.
 
 **Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. A review that misquotes the document loses the author's trust in the rest of it.
 
