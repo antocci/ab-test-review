@@ -46,7 +46,7 @@ The reader should be able to act after the top block alone. Everything below it 
 
 **Size.** At most five findings across the top and middle levels together, most important first, each three to four sentences including the fix. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and fold or drop the rest. At most three minor items, one line each. At most three good points and three questions. No preface before the heading and no closing summary. Say each thing once: the "Why" line names the top findings, the findings explain them, nothing else repeats them.
 
-**Language.** Write everything in the language the user is working in — headings, column names, dimension names, level names, and the verdict itself. Use the same translation for a term throughout.
+**Language.** Write everything in the language the user is working in — headings, column names, dimension names, level names, the marks in the table, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
 
 **Levels and verdict.** Use the level names and the verdict for this mode from SKILL.md. Number the main findings and put every one under a level heading; if a level is empty, omit its heading. Marks in the table are **Solid / Gaps / Problem / n/a** per `rubric.md`, and a top-level finding puts its row at Problem. In a design review, drop the Readout & decision row.
 
