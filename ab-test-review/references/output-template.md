@@ -21,7 +21,7 @@ The review has two parts. The **summary** is everything a busy reader needs: the
 ### Details
 
 **1. <same claim>** (<page / section / table>)
-<one short paragraph: the evidence, why it matters for the decision, and the numbers if the finding rests on them>
+<at most four sentences: what the document says, what goes wrong, the number that proves it>
 Fix: <concrete action>
 
 **2. ...**
@@ -40,9 +40,15 @@ Fix: <concrete action>
 
 ## Rules
 
-**Summary.** It must stand on its own and fit on one screen — about 150 words. Each finding is one line that a reader understands without the details: say what is wrong, not which section it is in. No numbers beyond the one or two that carry the point, no page references, no fixes other than the top one. Order findings by importance; the level tag uses the level names for this mode from SKILL.md.
+**Summary.** It must stand on its own and fit on one screen — about 150 words. The verdict is one sentence; a condition that could change it goes in the same sentence, not in extra ones. Each finding is one line that a reader understands without the details: say what is wrong, not which section it is in. No numbers beyond the one or two that carry the point, no page references, no fixes other than the top one. Order findings by importance; the level tag uses the level names for this mode from SKILL.md.
 
-**Details.** One entry per summary finding, under the same number, in the same order. Nothing appears in the details that is not in the summary, and the details do not restate the summary — they add the evidence, the reasoning, the calculation, and the fix. Keep each entry to one paragraph plus the fix line; if it needs more, it is probably two findings.
+**Details.** One entry per summary finding, under the same number, in the same order. Nothing appears in the details that is not in the summary. Each entry is at most four sentences plus the fix line: what the document says, what goes wrong because of it, and the one number that proves it if there is one. Leave out:
+- a second or third reason that leads to the same fix;
+- anything already said in the summary;
+- how you checked it, and reassurance ("the test can still be saved");
+- a neighbouring problem attached to this one — it is either its own finding or not worth including.
+
+The test for every sentence: could the author carry out the fix without it? If yes, cut it.
 
 **Size.** At most five findings. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and drop the rest; do not pack several separate problems into one finding to fit the limit. At most three minor items, three good points, and three questions, one line each. No preface before the heading and no closing summary.
 
