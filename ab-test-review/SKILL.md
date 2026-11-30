@@ -2,7 +2,7 @@
 name: ab-test-review
 description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or status questions about a running test. Based on Trustworthy Online Controlled Experiments by Kohavi, Tang, and Xu.
 metadata:
-  version: "0.5.0"
+  version: "0.6.0"
   reference: https://experimentguide.com
 ---
 
@@ -67,7 +67,7 @@ When unsure between two levels, ask what happens if the team ignores the finding
 
 ## References
 
-- `references/rubric.md` — the seven dimensions of a test and what a problem, gaps, and a solid state look like. Read for design help and for both review modes.
+- `references/rubric.md` — the seven dimensions of a test and what a problem, gaps, and a solid state look like. Read for design help, and in reviews as a coverage check.
 - `references/validity-checks.md` — validity checklist, design-versus-results comparison, common cheap fixes. Read for both review modes.
 - `references/verification-computations.md` — how to recompute SRM, power, intervals, and reconcile numbers. Read whenever the material contains checkable numbers.
 - `references/constrained-designs.md` — cluster and switchback designs, quasi-experiments, delayed outcomes, tests where people or AI agents deliver the treatment. Read only when the test has one of these features.

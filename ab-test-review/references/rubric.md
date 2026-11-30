@@ -1,15 +1,8 @@
 # Rubric
 
-Seven dimensions of a test. In a review, mark each one that applies; in design help, treat the "Solid" column as the list of things the doc should settle.
+Seven dimensions of a test: a map of what a design or readout has to settle. In design help, treat the "Solid" column as the list of things the doc should cover. In a review, walk the dimensions to make sure nothing important is skipped, then report only what matters as findings — the review does not include a table of marks.
 
-Each dimension gets one of three marks. They are a map of where the test is strong and weak; the verdict comes from the findings (see SKILL.md), not from the marks.
-
-- **Solid** — specific and backed by evidence; would survive a skeptical stakeholder.
-- **Gaps** — reasonable but incomplete; cannot carry the decision alone.
-- **Problem** — missing where the stage requires it, wrong, or the source of a top-level finding.
-- **n/a** — not expected at this stage.
-
-A finding at the top level (blocks launch / invalidates) always puts its dimension at **Problem**. Do not use letters, pluses, or in-between marks.
+The three columns describe what each dimension looks like when it is a problem, when it has gaps, and when it is solid.
 
 ## Dimensions
 
@@ -31,6 +24,6 @@ When a test has features covered by `constrained-designs.md`, fold them into the
 |---|---|
 | Idea | Decision & hypothesis; a first guess at the arms, the unit, and the primary metric; a rough feasibility read on sample size. |
 | Design review | Everything except Readout & decision. |
-| Results review | Everything. Rows about planning are marked on whether the plan existed and was followed; if no design was available, mark what the results show and say what could not be assessed. |
+| Results review | Everything. Rows about planning are judged on whether the plan existed and was followed; if no design was available, judge what the results show and say what could not be assessed. |
 
 A doc that explicitly defers something with a named owner and deadline ("stopping rule to be agreed with the platform team before ramp to 50%") has addressed it; judge the deferral on whether it is credible.

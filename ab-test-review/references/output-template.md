@@ -12,24 +12,19 @@ The reader should be able to act after the top block alone. Everything below it 
 **Top fix:** <the single most valuable next action>
 **Decision supported now:** <results review only: what the team can and cannot conclude today>
 
-| Dimension | Mark | Why |
-|---|---|---|
-| Decision & hypothesis | | |
-| Comparison design | | |
-| Metrics | | |
-| Power & duration | | |
-| Data validity & analysis | | |
-| Risk & operations | | |
-| Readout & decision | | |
-
 **Reviewed:** <what was looked at; what was missing or unreadable; which numbers were recomputed and matched; assumptions made>
 
 ### Findings
 
 **<Top level: Blocks launch | Invalidates>**
-1. **<claim in one line>** (<page / section / table>). <evidence and why it matters for the decision, 2–3 sentences>. Fix: <concrete action>.
+
+1. **<claim in one line>** (<page / section / table>)
+   Why it matters: <one or two sentences>
+   Numbers: <optional, one line: inputs → result>
+   Fix: <one or two sentences>
 
 **<Middle level: Fix before results | Limits>**
+
 2. ...
 
 **Minor**
@@ -44,13 +39,17 @@ The reader should be able to act after the top block alone. Everything below it 
 
 ## Rules
 
-**Size.** At most five findings across the top and middle levels together, most important first, each three to four sentences including the fix. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and fold or drop the rest. At most three minor items, one line each. At most three good points and three questions. No preface before the heading and no closing summary. Say each thing once: the "Why" line names the top findings, the findings explain them, nothing else repeats them.
+**Size.** At most five findings across the top and middle levels together, most important first. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and drop the rest; do not pack several separate problems into one finding to fit the limit. At most three minor items, three good points, and three questions, one line each. No preface before the heading and no closing summary. Say each thing once: the "Why" line names the top findings, the findings explain them, nothing else repeats them.
 
-**Language.** Write everything in the language the user is working in — headings, column names, dimension names, level names, the marks in the table, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
+**Shape of a finding.** Keep to the four labelled lines in the template. The claim is a single line a reader can understand without the rest. "Why it matters" and "Fix" are one or two sentences each. "Numbers" appears only when the finding rests on a figure, and fits on one line. A finding that needs more than this is two findings, or contains detail the reader does not need.
 
-**Levels and verdict.** Use the level names and the verdict for this mode from SKILL.md. Number the main findings and put every one under a level heading; if a level is empty, omit its heading. Marks in the table are **Solid / Gaps / Problem / n/a** per `rubric.md`, and a top-level finding puts its row at Problem. In a design review, drop the Readout & decision row.
+**Language.** Write everything in the language the user is working in — headings, line labels, level names, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
 
-**Evidence.** Every main finding points to where in the material it comes from. A finding that rests on a recomputation shows the inputs and the result in one sentence. Recomputations that merely confirm the document go in the "Reviewed" line ("sizing table reproduces"), not in a section of their own.
+**Levels and verdict.** Use the level names and the verdict for this mode from SKILL.md. Number the main findings and put every one under a level heading; if a level is empty, omit its heading.
+
+**Evidence.** Every main finding points to where in the material it comes from. Recomputations that merely confirm the document go in the "Reviewed" line ("sizing table reproduces"), not in a section of their own.
+
+**Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. A review that misquotes the document loses the author's trust in the rest of it.
 
 **Results reviews.** Gaps in the original design that no longer change anything (no stopping rule for a test that has finished) are not findings. Collect them in one last line: "For the next test: …".
 
