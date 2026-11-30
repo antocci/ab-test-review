@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0
+
+- Findings are written for a reader who has to act: plain-language consequence first, and a fix that gives the wording and the number, with options where the author must choose.
+
 ## 1.1.0
 
 - Findings beyond the five detailed ones are no longer dropped: blockers are never capped, and remaining real problems are listed one line each under "Also noted".

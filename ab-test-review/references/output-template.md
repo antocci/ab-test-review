@@ -22,7 +22,7 @@ The review has two parts. The **summary** is everything a busy reader needs: the
 
 **1. <same claim>** (<page / section / table>)
 <at most four sentences: what the document says, what goes wrong, the number that proves it>
-Fix: <concrete action>
+Fix: <what to do or the exact wording to put in the document, with numbers; options if the author has to choose>
 
 **2. ...**
 
@@ -50,6 +50,12 @@ Fix: <concrete action>
 
 The test for every sentence: could the author carry out the fix without it? If yes, cut it.
 
+**Write for someone who has to act on it.** The reader is an analyst or a developer, not a statistician, and may not have the document's decision rule in their head. For every finding:
+- Say what goes wrong in terms of the decision, in plain words, before any term of art: "a harmless voice would be rejected in one test out of five", not "the margin equals the MDE".
+- The fix is the thing to do tomorrow, not a direction to think in. Where the document needs new wording, give the wording, with a number in it: "ship only if the lower bound of the 95% interval for the difference is above −2 pp", not "set a margin and test against the interval".
+- When the fix depends on a choice only the author can make, offer two or three options and what each costs, instead of leaving the choice unstated.
+- If you had to write "and" between two different problems, they are two findings. Two rules that fail for opposite reasons are not one finding.
+
 **Size.** Detail about five findings, most important first. One root cause is one finding; do not pack several separate problems into one to fit. Two things override the limit:
 - Every top-level finding (blocks launch / invalidates) is listed and detailed, however many there are.
 - Nothing real is dropped silently. Middle-level findings beyond the five go under "Also noted", one line each, saying what is wrong without the full write-up. Polish goes there too, after the real problems. Keep that list to about seven lines; if more remain, end it with how many were left out and of what kind, so the reader can ask for them.
@@ -62,7 +68,7 @@ At most three good points and three questions, one line each. No preface before 
 
 **The "Reviewed" line.** Two sentences at most: what was read and what could not be, then what was recomputed and whether it matched ("sizing table and all MDEs reproduce"). Do not list each recomputed figure.
 
-**Consistency.** The top fix, the findings, and their fixes must agree with each other: do not recommend in one place what another place argues against. A fix is one action, two at most.
+**Consistency.** The top fix, the findings, and their fixes must agree with each other: do not recommend in one place what another place argues against.
 
 **Generic gaps are not main findings.** "No SRM check planned" or "no peeking policy stated" belongs under "Also noted" unless something specific in this test makes it likely to bite. Main findings are problems of this test, not items missing from a template.
 

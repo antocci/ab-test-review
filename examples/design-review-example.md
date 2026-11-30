@@ -37,7 +37,7 @@ Fix: either plan ten weeks, or state that the test is sized for +10% and that a 
 
 **4. No rule for a flat or negative result** (section "Decision")
 The doc says "ship if annual share grows" and nothing else. With the current metric that condition is almost guaranteed, so the test cannot change the decision.
-Fix: write down the action for each outcome of the new primary metric, including the drop in conversion at which the change is rolled back.
+Fix: add a three-line decision table, for example: "revenue per visitor up, interval above zero → ship; interval includes zero → keep the current default; paid conversion down by more than 0.3 pp → roll back even if revenue is up".
 
 **Also noted**
 - Refund rate for annual plans is not tracked; a pre-selected plan may be bought by mistake.
