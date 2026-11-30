@@ -1,8 +1,8 @@
 ---
 name: ab-test-review
-description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is).
+description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test, and combining several reviews of the same test into one. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is).
 metadata:
-  version: "1.2.1"
+  version: "1.3.0"
   reference: https://experimentguide.com
 ---
 
@@ -20,6 +20,8 @@ Size the response to what the user brought. When unsure between two modes, take 
 | **Design help** | A draft they are writing or want written | Work on the doc with them. Use `references/rubric.md` as the list of what a design doc should settle; fill gaps, propose concrete wording and numbers. No verdict unless asked. |
 | **Design review** | A design doc for a test that has not launched | The report from `references/output-template.md`. The verdict says whether the test is ready to launch. |
 | **Results review** | A readout, analysis, or numbers, with the decision not yet made | The report. The verdict says which conclusions the result can support. If the design is available, check the results against it. |
+
+| **Consolidated review** | Several reviews of one test to combine, or an explicit request for a thorough, multi-run review | One review checked against the document, per `references/consolidation.md`. Only on explicit request — a plain "review this" is always a single review. |
 
 Open-ended ideation ("what should we test next?") and general methodology questions are ordinary conversation, not a mode of this skill.
 
@@ -71,4 +73,5 @@ When unsure between two levels, ask what happens if the team ignores the finding
 - `references/validity-checks.md` — validity checklist, design-versus-results comparison, common cheap fixes. Read for both review modes.
 - `references/verification-computations.md` — how to recompute SRM, power, intervals, and reconcile numbers. Read whenever the material contains checkable numbers.
 - `references/constrained-designs.md` — cluster and switchback designs, quasi-experiments, delayed outcomes, tests where people or AI agents deliver the treatment. Read only when the test has one of these features.
-- `references/output-template.md` — the report format for the two review modes.
+- `references/output-template.md` — the report format for the review modes.
+- `references/consolidation.md` — when and how to run several independent reviews and merge them. Read only when the user asks for a consolidated or multi-run review.

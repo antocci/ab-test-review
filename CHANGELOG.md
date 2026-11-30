@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.0
+
+- New mode: consolidated review. On explicit request, several independent runs (or reviews the user brings) are merged into one, with every finding and number re-checked against the document. Never the default.
+
 ## 1.2.1
 
 - A concern the document itself gives grounds for is a finding (conditional if needed), not a question; questions are for things the material gives no sign of.

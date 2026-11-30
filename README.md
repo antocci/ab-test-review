@@ -12,8 +12,11 @@ The response is sized to what you bring:
 | A draft design doc | Help filling the gaps, using the rubric as the list of what a design should settle |
 | A design doc before launch | A review with a verdict: ready / ready after fixes / not ready |
 | Results before the decision | A review with a verdict on which conclusions the data can support, checked against the design if there is one |
+| Several reviews of one test, or a request for a thorough review | One consolidated review, checked against the document |
 
 A review has two parts. The summary gives the verdict, the reason, the single most valuable fix, and the main findings in one line each — enough to act on. The details repeat each finding with its evidence, calculation, and concrete fix. About five findings are detailed; blockers are never cut, and anything else real is listed in one line under "Also noted" rather than dropped. The verdict follows from the findings: any finding that blocks launch means "not ready". Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
+
+**Thorough review.** Reviews of the same document agree on the main problem but vary in the secondary findings. For a test that matters, ask for several runs to be merged — "run this review three times and consolidate" — or run it yourself a few times and ask to combine the results. The consolidation re-checks every finding and number against the document. It costs about four times a single review and happens only when you ask for it.
 
 See [`examples/design-review-example.md`](examples/design-review-example.md) for a full review of a made-up test.
 
@@ -27,7 +30,8 @@ ab-test-review/
     ├── validity-checks.md            # Validity checklist, design vs results, cheap fixes
     ├── verification-computations.md  # Recomputing SRM, power, intervals; reconciliation
     ├── constrained-designs.md        # Cluster, switchback, quasi, delayed outcomes, human/AI-delivered treatments
-    └── output-template.md            # Report format for the two review modes
+    ├── output-template.md            # Report format for the review modes
+    └── consolidation.md              # Running several independent reviews and merging them
 ```
 
 ## Installation
@@ -50,6 +54,7 @@ git clone https://github.com/antocci/ab-test-review.git
 - "Sanity-check this readout — can we trust the uplift?"
 - "We want to test a new onboarding flow — is it worth a test, and how should we set it up?"
 - "Help me finish this design doc, the power section is empty"
+- "Do a thorough review of this readout: three independent runs, then consolidate"
 
 ## Which model to use
 
