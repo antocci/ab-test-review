@@ -1,0 +1,19 @@
+# Changelog
+
+## 1.0.0
+
+First stable version. The modes, the verdict scale, and the output format are now considered fixed.
+
+- Four modes sized to what the user brings: idea, design help, design review, results review.
+- Verdict derived from the highest-level finding, with separate scales for design reviews (ready / ready after fixes / not ready) and results reviews (trustworthy / trustworthy with limits / cannot be trusted).
+- Two-part review: a standalone summary of about 150 words, then details per finding with evidence and a concrete fix. At most five findings.
+- Core checks are domain-neutral. Cluster and switchback designs, quasi-experiments, delayed outcomes, and treatments delivered by people or AI agents live in one optional reference.
+- Checks added from real-document runs: metrics the treatment distorts, proxy metrics when the outcome is not detectable, non-inferiority with partial delivery, guardrails without power, many balance checks at once, control levels against history, consistency between text, diagrams, and sizing.
+- Recomputation of sizing, SRM, and intervals, with a final pass comparing every quoted figure against its source.
+- Removed: letter grades and the gradecard, author verdicts, mandatory attribution line, automatic saving of a scorecard file.
+
+Validated on eight real design docs and readouts across three models, plus mode and activation checks. See README for known limits.
+
+## 0.3.1 and earlier
+
+Initial versions: a ten- and then eleven-dimension gradecard with letter grades, a verdict computed from the grade average, and extensive guidance for operational pilots.

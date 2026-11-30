@@ -19,6 +19,8 @@ The response is sized to what you bring:
 
 A review has two parts. The summary gives the verdict, the reason, the single most valuable fix, and up to five findings in one line each — enough to act on. The details repeat each finding with its evidence, calculation, and concrete fix. The verdict follows from the findings: any finding that blocks launch means "not ready". Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
 
+See [`examples/design-review-example.md`](examples/design-review-example.md) for a full review of a made-up test.
+
 ## Structure
 
 ```
@@ -52,6 +54,17 @@ git clone https://github.com/antocci/ab-test-review.git
 - "Sanity-check this readout — can we trust the uplift?"
 - "We want to test a new onboarding flow — is it worth a test, and how should we set it up?"
 - "Help me finish this design doc, the power section is empty"
+
+## How it was checked
+
+The skill was run on eight real design docs and readouts (product tests, credit-risk tests, an AI voice test) on three Claude models, and the reviews were compared with an independent reading of the documents. Three documents were checked by hand in full. Idea and design-help modes and activation were checked on made-up prompts.
+
+Known limits:
+
+- Models occasionally misread a number from a chart or screenshot. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding.
+- On a document that contradicts itself, models may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
+- The length limits are followed loosely: reviews run to about 1,000 words in total, with the summary around 180.
+- No test document in the evaluation set earned the top verdict, so the bar for "ready" is not yet calibrated against a document known to be good.
 
 ## License
 

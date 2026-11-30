@@ -1,8 +1,8 @@
 ---
 name: ab-test-review
-description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or status questions about a running test. Based on Trustworthy Online Controlled Experiments by Kohavi, Tang, and Xu.
+description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is). Based on Trustworthy Online Controlled Experiments by Kohavi, Tang, and Xu.
 metadata:
-  version: "0.8.0"
+  version: "1.0.0"
   reference: https://experimentguide.com
 ---
 
@@ -16,7 +16,7 @@ Size the response to what the user brought. When unsure between two modes, take 
 
 | Mode | The user has | Respond with |
 |---|---|---|
-| **Idea** | A concrete test idea, no document yet | A short conversational reply: whether this needs an experiment at all, the 3–5 risks or open questions that matter most, and a sketch of a sensible design. No table, no verdict. |
+| **Idea** | A concrete test idea, no document yet | A short conversational reply, around 300 words: whether this needs an experiment at all, the three to five risks or open questions that matter most, and a sketch of a sensible design in a few lines. No table, no verdict. |
 | **Design help** | A draft they are writing or want written | Work on the doc with them. Use `references/rubric.md` as the list of what a design doc should settle; fill gaps, propose concrete wording and numbers. No verdict unless asked. |
 | **Design review** | A design doc for a test that has not launched | The report from `references/output-template.md`. The verdict says whether the test is ready to launch. |
 | **Results review** | A readout, analysis, or numbers, with the decision not yet made | The report. The verdict says which conclusions the result can support. If the design is available, check the results against it. |
