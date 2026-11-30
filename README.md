@@ -51,11 +51,18 @@ git clone https://github.com/antocci/ab-test-review.git
 - "We want to test a new onboarding flow — is it worth a test, and how should we set it up?"
 - "Help me finish this design doc, the power section is empty"
 
+## Which model to use
+
+The skill was tested only with Claude models. The pattern there was clear: the most capable models gave reliable reviews; a mid-size model found the main problem but ranked the rest less well and sometimes misquoted numbers; the smallest model produced false findings and is not recommended.
+
+With other providers' models the skill is untested. Use the most capable one you have, and check its first few reviews against documents you know well before relying on it.
+
 ## Known limits
 
-- Models occasionally misquote a number from a chart or table. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding. Smaller models do this more often and also prioritise findings less well.
+- Models occasionally misquote a number from a chart or table. The skill asks for a final check of quoted figures, which helps but is not a guarantee — spot-check numbers that drive a finding.
 - On a document that contradicts itself, runs may differ on whether the verdict is "not ready" or "ready after fixes, unless …". The findings are the same; the label can differ.
-- The length limits are followed loosely: reviews run to about 1,000 words in total, with the summary around 180.
+- The length limits are followed loosely: reviews run to 1,000–1,400 words in total, with the summary around 190.
+- When a fix includes an estimate (how often a rule would misfire, how long a test must run), different runs can give different numbers because they count the inputs differently. Treat such figures as orders of magnitude.
 
 ## Background
 
