@@ -2,52 +2,53 @@
 
 For design reviews and results reviews. Idea mode and design help are conversational and do not use this template.
 
-The reader should be able to act after the top block alone. Everything below it is support, so keep it short.
+The review has two parts. The **summary** is everything a busy reader needs: they can act on it without reading further. The **details** are for whoever wants to check a specific point or fix it.
 
 ```markdown
 ## Review: <test name>
 
+### Summary
+
 **Verdict:** <verdict> — <one clause: what it means here>
-**Why:** <at most two sentences: the finding or findings that set the verdict, or what makes the test solid>
+**Why:** <at most two sentences>
 **Top fix:** <the single most valuable next action>
 **Decision supported now:** <results review only: what the team can and cannot conclude today>
 
-**Reviewed:** <what was looked at; what was missing or unreadable; which numbers were recomputed and matched; assumptions made>
+**Findings**
+1. [<level>] <the problem in one line, in plain words>
+2. [<level>] ...
 
-### Findings
+### Details
 
-**<Top level: Blocks launch | Invalidates>**
+**1. <same claim>** (<page / section / table>)
+<one short paragraph: the evidence, why it matters for the decision, and the numbers if the finding rests on them>
+Fix: <concrete action>
 
-1. **<claim in one line>** (<page / section / table>)
-   Why it matters: <one or two sentences>
-   Numbers: <optional, one line: inputs → result>
-   Fix: <one or two sentences>
-
-**<Middle level: Fix before results | Limits>**
-
-2. ...
+**2. ...**
 
 **Minor**
 - <one line each>
 
-### What is already good
-- <specific choice> — <the risk it removes>.
+**What is already good**
+- <specific choice> — <the risk it removes>
 
-### Questions for the authors
+**Questions for the authors**
 - <something the reviewer could not determine from the material>
+
+**Reviewed:** <what was looked at; what was missing or unreadable; which numbers were recomputed and matched; assumptions made>
 ```
 
 ## Rules
 
-**Size.** At most five findings across the top and middle levels together, most important first. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and drop the rest; do not pack several separate problems into one finding to fit the limit. At most three minor items, three good points, and three questions, one line each. No preface before the heading and no closing summary. Say each thing once: the "Why" line names the top findings, the findings explain them, nothing else repeats them.
+**Summary.** It must stand on its own and fit on one screen — about 150 words. Each finding is one line that a reader understands without the details: say what is wrong, not which section it is in. No numbers beyond the one or two that carry the point, no page references, no fixes other than the top one. Order findings by importance; the level tag uses the level names for this mode from SKILL.md.
 
-**Shape of a finding.** Keep to the four labelled lines in the template. The claim is a single line a reader can understand without the rest. "Why it matters" and "Fix" are one or two sentences each. "Numbers" appears only when the finding rests on a figure, and fits on one line. A finding that needs more than this is two findings, or contains detail the reader does not need.
+**Details.** One entry per summary finding, under the same number, in the same order. Nothing appears in the details that is not in the summary, and the details do not restate the summary — they add the evidence, the reasoning, the calculation, and the fix. Keep each entry to one paragraph plus the fix line; if it needs more, it is probably two findings.
 
-**Language.** Write everything in the language the user is working in — headings, line labels, level names, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
+**Size.** At most five findings. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and drop the rest; do not pack several separate problems into one finding to fit the limit. At most three minor items, three good points, and three questions, one line each. No preface before the heading and no closing summary.
 
-**Levels and verdict.** Use the level names and the verdict for this mode from SKILL.md. Number the main findings and put every one under a level heading; if a level is empty, omit its heading.
+**Language.** Write everything in the language the user is working in — headings, labels, level names, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
 
-**Evidence.** Every main finding points to where in the material it comes from. Recomputations that merely confirm the document go in the "Reviewed" line ("sizing table reproduces"), not in a section of their own.
+**Evidence.** Every entry in the details points to where in the material it comes from. Recomputations that merely confirm the document go in the "Reviewed" line ("sizing table reproduces"), not in a finding.
 
 **Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. A review that misquotes the document loses the author's trust in the rest of it.
 
