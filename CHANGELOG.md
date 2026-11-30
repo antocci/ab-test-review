@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0
+
+- Findings beyond the five detailed ones are no longer dropped: blockers are never capped, and remaining real problems are listed one line each under "Also noted".
+
 ## 1.0.1
 
 - Number check now requires recomputing any quoted change from the two values quoted.

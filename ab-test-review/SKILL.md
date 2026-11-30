@@ -2,7 +2,7 @@
 name: ab-test-review
 description: Helps an analyst with a specific A/B test or experiment at any point before the decision is made — pressure-testing a concrete test idea, drafting or improving a design doc, reviewing a design before launch, or checking results before the ship/no-ship call. Use when the user brings a concrete test (at least a change and a goal) and wants it evaluated, designed, or checked, e.g. "review this design doc", "can we trust this uplift?", "we want to test a new checkout flow — is it worth a test and how should we set it up?". Also covers whether to stop or extend a running test. Not for open-ended brainstorming about what to test, general statistics or methodology questions with no specific test behind them, or purely informational questions about a running test (how long is left, what the split is). Based on Trustworthy Online Controlled Experiments by Kohavi, Tang, and Xu.
 metadata:
-  version: "1.0.1"
+  version: "1.1.0"
   reference: https://experimentguide.com
 ---
 
@@ -28,7 +28,7 @@ In a results review with no design in sight, ask once where the design lives —
 ## How to review
 
 - **Start from the decision.** What will the team do differently on a win, a loss, a flat result? A clean test that cannot change a decision is itself the main finding. So is a question that did not need an experiment: the answer is obvious, the change is cheaply reversible, or existing data already settles it.
-- **Rank by impact, not coverage.** Lead with what could produce a wrong decision, then what is cheap to fix. A review with five findings that matter is more useful than one with fifteen; leave out anything that would not change what the team does. One root cause is one finding, with its consequences listed inside it.
+- **Rank by impact, not coverage.** Lead with what could produce a wrong decision, then what is cheap to fix. A review that details the five findings that matter most is more useful than one that gives fifteen equal weight; leave out what would not change what the team does, and list — rather than silently drop — real problems that did not make the top five. One root cause is one finding, with its consequences listed inside it.
 - **Judge against the stage and the constraints.** An idea is not faulted for lacking a stopping rule; a readout is faulted for lacking validity checks. A design forced away from the textbook (cluster randomization, no holdout, a quasi-experiment) is judged on whether its limits are named and handled.
 - **Same bar for wins and losses.** A surprisingly large effect gets more scrutiny, not less (Twyman's law).
 - **Recompute what can be recomputed.** If the artifacts contain arm counts, baselines, sample sizes, intervals, or p-values, check them (`references/verification-computations.md`). A claim contradicted by its own numbers is the strongest finding there is.

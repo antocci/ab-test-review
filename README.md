@@ -17,7 +17,7 @@ The response is sized to what you bring:
 | A design doc before launch | A review with a verdict: ready / ready after fixes / not ready |
 | Results before the decision | A review with a verdict on which conclusions the data can support, checked against the design if there is one |
 
-A review has two parts. The summary gives the verdict, the reason, the single most valuable fix, and up to five findings in one line each — enough to act on. The details repeat each finding with its evidence, calculation, and concrete fix. The verdict follows from the findings: any finding that blocks launch means "not ready". Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
+A review has two parts. The summary gives the verdict, the reason, the single most valuable fix, and the main findings in one line each — enough to act on. The details repeat each finding with its evidence, calculation, and concrete fix. About five findings are detailed; blockers are never cut, and anything else real is listed in one line under "Also noted" rather than dropped. The verdict follows from the findings: any finding that blocks launch means "not ready". Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
 
 See [`examples/design-review-example.md`](examples/design-review-example.md) for a full review of a made-up test.
 

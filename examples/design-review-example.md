@@ -39,7 +39,7 @@ Fix: either plan ten weeks, or state that the test is sized for +10% and that a 
 The doc says "ship if annual share grows" and nothing else. With the current metric that condition is almost guaranteed, so the test cannot change the decision.
 Fix: write down the action for each outcome of the new primary metric, including the drop in conversion at which the change is rolled back.
 
-**Minor**
+**Also noted**
 - Refund rate for annual plans is not tracked; a pre-selected plan may be bought by mistake.
 
 **What is already good**

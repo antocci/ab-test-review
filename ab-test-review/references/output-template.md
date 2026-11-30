@@ -26,8 +26,8 @@ Fix: <concrete action>
 
 **2. ...**
 
-**Minor**
-- <one line each>
+**Also noted**
+- <one line each: remaining real problems first, then polish>
 
 **What is already good**
 - <specific choice> — <the risk it removes>
@@ -40,7 +40,7 @@ Fix: <concrete action>
 
 ## Rules
 
-**Summary.** It must stand on its own and fit on one screen — about 150 words. The verdict is one sentence; a condition that could change it goes in the same sentence, not in extra ones. Each finding is one line that a reader understands without the details: say what is wrong, not which section it is in. No numbers beyond the one or two that carry the point, no page references, no fixes other than the top one. Order findings by importance; the level tag uses the level names for this mode from SKILL.md.
+**Summary.** It must stand on its own and fit on one screen — about 150 words. Its findings list holds the detailed findings; if more are listed under "Also noted", the last line of the list says so ("plus four smaller items below"). The verdict is one sentence; a condition that could change it goes in the same sentence, not in extra ones. Each finding is one line that a reader understands without the details: say what is wrong, not which section it is in. No numbers beyond the one or two that carry the point, no page references, no fixes other than the top one. Order findings by importance; the level tag uses the level names for this mode from SKILL.md.
 
 **Details.** One entry per summary finding, under the same number, in the same order. Nothing appears in the details that is not in the summary. Each entry is at most four sentences plus the fix line: what the document says, what goes wrong because of it, and the one number that proves it if there is one. Leave out:
 - a second or third reason that leads to the same fix;
@@ -50,7 +50,11 @@ Fix: <concrete action>
 
 The test for every sentence: could the author carry out the fix without it? If yes, cut it.
 
-**Size.** At most five findings. One root cause is one finding. If more than five things qualify, keep the five that matter most for the decision and drop the rest; do not pack several separate problems into one finding to fit the limit. At most three minor items, three good points, and three questions, one line each. No preface before the heading and no closing summary.
+**Size.** Detail about five findings, most important first. One root cause is one finding; do not pack several separate problems into one to fit. Two things override the limit:
+- Every top-level finding (blocks launch / invalidates) is listed and detailed, however many there are.
+- Nothing real is dropped silently. Middle-level findings beyond the five go under "Also noted", one line each, saying what is wrong without the full write-up. Polish goes there too, after the real problems. Keep that list to about seven lines; if more remain, end it with how many were left out and of what kind, so the reader can ask for them.
+
+At most three good points and three questions, one line each. No preface before the heading and no closing summary.
 
 **Language.** Write everything in the language the user is working in — headings, labels, level names, and the verdict itself. Nothing from the template stays in English in a non-English review. Use the same translation for a term throughout.
 
@@ -60,7 +64,7 @@ The test for every sentence: could the author carry out the fix without it? If y
 
 **Consistency.** The top fix, the findings, and their fixes must agree with each other: do not recommend in one place what another place argues against. A fix is one action, two at most.
 
-**Generic gaps are not main findings.** "No SRM check planned" or "no peeking policy stated" belongs under Minor unless something specific in this test makes it likely to bite. Main findings are problems of this test, not items missing from a template.
+**Generic gaps are not main findings.** "No SRM check planned" or "no peeking policy stated" belongs under "Also noted" unless something specific in this test makes it likely to bite. Main findings are problems of this test, not items missing from a template.
 
 **Check your numbers before sending.** Go through the finished review and compare every figure you quote with its source: the right row and column, the point estimate rather than an interval bound, the right arm, the right unit (percent or percentage points). Re-run any probability or sample size you state. Whenever you quote two values and the change between them, compute the change from those two values yourself — do not copy a percentage from a nearby column. A review that misquotes the document loses the author's trust in the rest of it.
 
