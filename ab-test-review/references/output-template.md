@@ -51,10 +51,12 @@ Fix: <what to do or the exact wording to put in the document, with numbers; opti
 The test for every sentence: could the author carry out the fix without it? If yes, cut it.
 
 **Write for someone who has to act on it.** The reader is an analyst or a developer, not a statistician, and may not have the document's decision rule in their head. For every finding:
-- Say what goes wrong in terms of the decision, in plain words, before any term of art: "a harmless voice would be rejected in one test out of five", not "the margin equals the MDE".
+- The one-line claim — in the summary and as the heading in the details — says what will go wrong, in words anyone on the team understands. No abbreviations or terms of art there (MDE, CI, SRM, ITT, non-inferiority, power), unless the reviewed document itself uses them as names. "A harmless voice would be rejected in one test out of five", not "the margin equals the MDE"; "the test is too small to notice a 2-point drop in promises", not "the guardrail is underpowered".
+- In the paragraph, the plain statement comes first; a technical term may follow it when the author will need it to look something up.
 - The fix is the thing to do tomorrow, not a direction to think in. Where the document needs new wording, give the wording, with a number in it: "ship only if the lower bound of the 95% interval for the difference is above −2 pp", not "set a margin and test against the interval".
 - When the fix depends on a choice only the author can make, offer two or three options and what each costs, instead of leaving the choice unstated.
 - If you had to write "and" between two different problems, they are two findings. Two rules that fail for opposite reasons are not one finding.
+- A concern that rests entirely on a fact you do not know, with nothing in the material suggesting it is true, is a question for the authors, not a finding.
 
 **Size.** Detail about five findings, most important first. One root cause is one finding; do not pack several separate problems into one to fit. Two things override the limit:
 - Every top-level finding (blocks launch / invalidates) is listed and detailed, however many there are.
