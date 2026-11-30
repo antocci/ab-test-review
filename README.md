@@ -1,33 +1,35 @@
 # ab-test-review
 
-An Agent Skill for reviewing A/B tests at any stage of their lifecycle — design docs before launch, in-flight health checks, and post-test readouts. Compatible with Claude Code and other Agent Skills consumers.
+An Agent Skill that helps an analyst with a specific A/B test at any point before the decision is made: pressure-testing an idea, drafting a design doc, reviewing a design before launch, and checking results before the ship/no-ship call. Compatible with Claude Code and other Agent Skills consumers.
 
-Grounded in *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu, but built for real-world operational pilots, not just web-scale product experiments: conservative controls (e.g., human operator as the baseline for an AI caller), cluster randomization, delayed outcomes, no-global-holdout settings, and quasi-experimental fallbacks are all first-class citizens.
+Based on *[Trustworthy Online Controlled Experiments](https://experimentguide.com)* by Kohavi, Tang, and Xu.
 
-*Inspired by the [ml-system-design-review](https://github.com/ML-SystemDesign/MLSystemDesign/tree/main/skills) skill by Valerii Babushkin and Arseny Kravchenko — same review pattern, retargeted from ML system designs to A/B tests.*
+*Inspired by the [ml-system-design-review](https://github.com/ML-SystemDesign/MLSystemDesign/tree/main/skills) skill by Valerii Babushkin and Arseny Kravchenko.*
 
 ## What it does
 
-Given a test design, a readout, or both, the skill produces:
+The response is sized to what you bring:
 
-1. **Scorecard** — a one-page verdict (approve / approve with concerns / needs improvement) computed from a 10-dimension gradecard, with critical-finding count, top fix, and a reusable takeaway. Saved as a shareable `ab-scorecard-<test>.md`.
-2. **Comments** — findings ordered by severity, low-hanging fruit, good decisions worth preserving, questions for the authors, and a prioritized fix plan.
+| You have | You get |
+|---|---|
+| A concrete test idea | A short reply: is a test needed at all, the main risks, a sketch of a design |
+| A draft design doc | Help filling the gaps, using the rubric as the list of what a design should settle |
+| A design doc before launch | A full review with a verdict on "ready to launch?" |
+| Results before the decision | A full review with a verdict on "can this result be trusted?", checked against the design if there is one |
 
-When both a design and results are available, the skill audits them against each other — a readout that quietly swaps the primary metric or stops early on a good p-value is a finding, not a footnote.
+A full review contains a verdict (approve / approve with concerns / needs improvement) derived from the findings, a seven-row gradecard, findings by severity with concrete fixes, what is already good, and questions for the authors. Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
 
 ## Structure
 
 ```
 ab-test-review/
-├── SKILL.md                              # Activation, evidence modes, posture, severity, routing
+├── SKILL.md                          # Modes, review principles, severity and verdict
 └── references/
-    ├── review-workflow.md                # Classify → evidence pass → design-doc gate → triage
-    ├── rubrics.md                        # 10-dimension gradecard, stage adjustment, author verdicts
-    ├── design-and-results-audit.md       # Comparing design intent with actual execution
-    ├── operational-pilots.md             # Pilots, AI-agent treatments, cluster/quasi designs
-    ├── red-flags-and-fixes.md            # Validity checklist, critical/major flags, cheap fixes
-    ├── praise-patterns.md                # Non-cringy, mechanism-tied praise
-    └── output-templates.md               # Scorecard + comments format, verdict math
+    ├── rubric.md                     # Seven dimensions: weak / workable / strong
+    ├── validity-checks.md            # Validity checklist, design vs results, cheap fixes
+    ├── verification-computations.md  # Recomputing SRM, power, intervals; reconciliation
+    ├── constrained-designs.md        # Cluster, switchback, quasi, delayed outcomes, human/AI-delivered treatments
+    └── output-template.md            # Report format for the two review modes
 ```
 
 ## Installation
@@ -46,13 +48,10 @@ git clone https://github.com/antocci/ab-test-review.git
 
 ## Usage
 
-Upload a test design, a pilot plan, or a readout and ask for a review:
-
 - "Review this A/B test design before we launch"
-- "Sanity-check this pilot readout — can we trust the uplift?"
-- "We're testing AI calls vs operator calls, grade this plan"
-
-The skill detects the stage (pre-launch / in-flight / readout) and scales rigor accordingly — a hypothesis sketch isn't punished for missing runbooks, but a readout without validity checks is.
+- "Sanity-check this readout — can we trust the uplift?"
+- "We want to test a new onboarding flow — is it worth a test, and how should we set it up?"
+- "Help me finish this design doc, the power section is empty"
 
 ## License
 

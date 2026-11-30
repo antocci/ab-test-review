@@ -14,7 +14,7 @@ When the artifacts contain checkable numbers, recompute instead of trusting. A c
 
 Run whichever of these the available numbers permit:
 
-- **SRM (sample ratio mismatch).** Chi-square goodness-of-fit of observed arm counts against the designed split. `scipy.stats.chisquare([n_a, n_b], f_exp=[N*r, N*(1-r)])`. p < 0.001 is an unhandled SRM if the readout proceeded anyway — critical per SKILL.md. Between 0.001 and 0.01, ask what investigation happened.
+- **SRM (sample ratio mismatch).** Chi-square goodness-of-fit of observed arm counts against the designed split. `scipy.stats.chisquare([n_a, n_b], f_exp=[N*r, N*(1-r)])`. p < 0.001 is an unhandled SRM if the readout proceeded anyway; that is critical. Between 0.001 and 0.01, ask what investigation happened.
 - **Power and MDE.** From baseline rate, per-arm N, and alpha, recompute the detectable effect: MDE ≈ (z_α/2 + z_β) · sqrt(2·p·(1−p)/n) for proportions, at the unit the design randomizes. Compare with the claimed power or MDE. An underpowered test presented as proof of "no effect" is critical; power math done at the wrong unit is major.
 - **CI and p-value consistency.** From the point estimate, N, and baseline, recompute the standard error and check the reported interval and p-value against each other and against the estimate. A CI excluding zero alongside p > 0.05 (or the reverse) means at least one of them is wrong.
 - **Cluster design effect.** For clustered delivery, effective N = N / (1 + (m−1)·ICC) where m is average cluster size. If ICC is unreported, do not invent one — show the power surviving at labeled sensitivity values (e.g., ICC 0.01 and 0.05) and ask which the team believes.
@@ -30,9 +30,9 @@ Phrase the finding with its inputs, like other evidence references:
 - `design.md:22` claims 80% power at a 2pp MDE; from the stated 18% baseline and 4,100 per arm, the detectable effect at 80% power is ≈ 3.4pp — the readout's "no effect" conclusion is unsupported at the effect size the decision cares about.
 - `results.xlsx` arm totals (61,240) do not reconcile with the exposure log summary in slide 2 (58,003); the 3,237-unit gap is unexplained and could hide an asymmetric filter.
 
-Classify each confirmed contradiction per the Severity section in SKILL.md; a computation that merely narrows uncertainty goes to questions for authors with the recommended default.
+Classify each confirmed contradiction per the severity definitions in SKILL.md; a computation that only narrows uncertainty goes to questions for the authors.
 
 ## When Not To Compute
 
 - Verification is spot-checking claims, not redoing the analysis. If the checks suggest the analysis itself is untrustworthy, recommend a reanalysis as a fix with an owner — do not build a parallel pipeline inside the review.
-- No checkable numbers means skip silently. Do not pad the report with "could not verify" lines; the absence of numbers is itself a finding only where the number is load-bearing (a readout with no arm counts anywhere cannot support an SRM claim, and says so once).
+- No checkable numbers means skip silently. The absence of numbers is itself a finding only where the number is load-bearing (a readout with no arm counts anywhere cannot support an SRM claim, and says so once).
