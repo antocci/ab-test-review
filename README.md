@@ -14,18 +14,18 @@ The response is sized to what you bring:
 |---|---|
 | A concrete test idea | A short reply: is a test needed at all, the main risks, a sketch of a design |
 | A draft design doc | Help filling the gaps, using the rubric as the list of what a design should settle |
-| A design doc before launch | A full review with a verdict on "ready to launch?" |
-| Results before the decision | A full review with a verdict on "can this result be trusted?", checked against the design if there is one |
+| A design doc before launch | A review with a verdict: ready / ready after fixes / not ready |
+| Results before the decision | A review with a verdict on which conclusions the data can support, checked against the design if there is one |
 
-A full review contains a verdict (approve / approve with concerns / needs improvement) derived from the findings, a seven-row gradecard, findings by severity with concrete fixes, what is already good, and questions for the authors. Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
+A review opens with the verdict, the reason, and the single most valuable fix, followed by a seven-row table (solid / gaps / problem), at most five main findings with concrete fixes, what is already good, and questions for the authors. The verdict follows from the findings: any finding that blocks launch means "not ready". Numbers in the material (arm counts, power, intervals) are recomputed rather than taken on trust.
 
 ## Structure
 
 ```
 ab-test-review/
-├── SKILL.md                          # Modes, review principles, severity and verdict
+├── SKILL.md                          # Modes, review principles, finding levels and verdict
 └── references/
-    ├── rubric.md                     # Seven dimensions: weak / workable / strong
+    ├── rubric.md                     # Seven dimensions: problem / gaps / solid
     ├── validity-checks.md            # Validity checklist, design vs results, cheap fixes
     ├── verification-computations.md  # Recomputing SRM, power, intervals; reconciliation
     ├── constrained-designs.md        # Cluster, switchback, quasi, delayed outcomes, human/AI-delivered treatments

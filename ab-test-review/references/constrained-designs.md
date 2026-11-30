@@ -15,7 +15,7 @@ These are still controlled experiments. Judge them on whether the constraint is 
 ## Cluster and switchback randomization
 
 - When the treatment is delivered through a shared unit (store, region, team, agent, time slot), randomize that unit, or name the contamination path and monitor it.
-- Clustering shrinks the effective sample. Power and variance are computed at the cluster level; row-level analysis of clustered delivery produces false precision and is critical when the conclusion depends on it.
+- Clustering shrinks the effective sample. Power and variance are computed at the cluster level; row-level analysis of clustered delivery produces false precision; when the conclusion depends on it, that is a top-level finding.
 - With few clusters, stratify or pair on strong predictors of the outcome.
 - Switchback (alternating periods) suits shared-capacity settings such as marketplaces and queues. Check the period length against carryover from the previous period.
 
@@ -26,7 +26,7 @@ When randomization is not possible, the fallback is judged on its honesty.
 - Pre/post needs an argument about seasonality, mix shift, and concurrent changes, ideally with a comparison group (difference-in-differences) and evidence of parallel pre-trends.
 - Geo or site splits need evidence the groups were comparable before.
 - Matched cohorts need the matching variables, the unmatched remainder, and the residual-confounding caveat stated.
-- The readout carries a visible caveat about causal strength. A pre/post delta presented with the confidence of a randomized test is critical.
+- The readout carries a visible caveat about causal strength. A pre/post delta presented with the confidence of a randomized test is a top-level finding.
 
 ## Delayed outcomes
 
@@ -42,5 +42,5 @@ When randomization is not possible, the fallback is judged on its honesty.
 - **Versioning.** For an AI treatment, model and prompt versions are logged per interaction. A mid-test prompt rewrite is a treatment change; a large one may mean restarting the test.
 - **Fair comparison.** Both arms face the same case mix and routing. Sending the easy cases to one arm is a validity defect.
 - **Fallback.** What happens when the AI fails mid-interaction, and does the fallback move the user into the other arm's experience?
-- **Quality and compliance as guardrails.** Complaint and escalation rates and, in regulated channels, disclosure and contact rules. A compliance breach is critical regardless of uplift.
+- **Quality and compliance as guardrails.** Complaint and escalation rates and, in regulated channels, disclosure and contact rules. A compliance breach is a top-level finding regardless of uplift.
 - **Human factors.** Staff and users behave differently early on (Hawthorne, novelty); differing incentives or enthusiasm between the teams running each arm confound the comparison.

@@ -1,6 +1,6 @@
 # Validity Checks
 
-Use this to find what could make the test give a confident wrong answer. Check the design's claims and, when results exist, the actual logs, queries, and numbers. Severity definitions are in SKILL.md; anything here that invalidates the comparison is critical.
+Use this to find what could make the test give a confident wrong answer. Check the design's claims and, when results exist, the actual logs, queries, and numbers. Levels are defined in SKILL.md. In a design review, apply each item as "does the plan prevent this?"; in a results review, as "is there evidence this did not happen?".
 
 ## Checklist
 
@@ -15,6 +15,12 @@ Use this to find what could make the test give a confident wrong answer. Check t
 - Triggering is used where only part of the traffic can see the change; otherwise the effect is diluted and the test is underpowered for no reason.
 - Filters, exclusions, joins, and data loss are symmetric; drop rates are compared across arms.
 - Bots, internal traffic, and extreme outliers are handled by a rule set before results.
+- No filter applied after assignment depends on behaviour the treatment can change ("clean sessions", "active users", "answered calls", "completed onboarding"). Compare the share removed from each arm.
+
+**Metrics the treatment distorts**
+- The denominator or the analysed set of the primary metric is not itself moved by the treatment. A rate per issued loan when the treatment changes who gets a loan, a share of balance when the treatment raises balances, a conversion among users who tapped when the treatment changes who taps — each can improve with no real gain. Ask for a version computed per randomized unit, and treat the conditional one as diagnostic.
+- The treatment does not change how the metric is measured (a faster voice shortens the window in which an early hang-up is counted; a new screen fires different events).
+- A treatment that only moves an action later in time is not judged on a window that ends before the action can happen.
 
 **Interference**
 - Units in different arms cannot affect each other through a shared resource: marketplace supply, inventory, ad budget, social graph, rankings trained on both arms, a shared support queue.
@@ -27,27 +33,38 @@ Use this to find what could make the test give a confident wrong answer. Check t
 - Nothing external hit the arms asymmetrically (release, outage, campaign, holiday).
 
 **Analysis**
-- Fixed-horizon or sequential — stated in advance and followed. Stopping early on a good p-value under a fixed-horizon plan is critical.
+- Fixed-horizon or sequential — stated in advance and followed. Stopping early on a good p-value under a fixed-horizon plan invalidates the result.
 - Variance is computed at the randomization unit. Page-view or order-level tests on user-level randomization, and ratio metrics, need the delta method, bootstrap, or user-level aggregation.
 - Many metrics or segments looked at: a hierarchy, a correction, or an explicit "exploratory" label. A significant segment in a flat test is a hypothesis, not a result.
 - A segment result that reverses the overall result is checked for mix differences (Simpson's paradox).
-- "No effect" is claimed only when the interval excludes effects that would matter for the decision.
+- "No effect" is claimed only when the interval excludes effects that would matter for the decision. The same applies to guardrails: "no significant harm" passes a guardrail only if the test could have detected harm of the size that matters.
+- A decision framed as "not worse than X" is analysed as non-inferiority: the margin, the confidence level, and the action for an inconclusive result are stated. When part of the test arm never receives the treatment, the all-assigned estimate is diluted toward zero, which favours "not worse" — require the delivery rate and an estimate for those actually treated alongside it.
+- A rule like "if any balance check differs significantly, the result is invalid" is sized for the number of checks: with twenty checks at 5%, a healthy split fails it about two times in three.
 - A surprising result is checked for bugs before it is believed.
 
 **Treatment**
 - What was delivered is what was designed, and it did not change mid-test; if it did, the change is logged and its impact assessed.
+- The control is what users get today. A control that was altered for the test (an option removed, a step added) answers a different question.
+- What is recommended for rollout is what was tested.
+
+**Internal consistency**
+- Text, diagrams, and the sizing table describe the same test: same trigger, same arms and split, same population, same window.
+- Metric levels in the control arm are in line with history, and funnel steps are monotonic. A control that looks nothing like last month is a reason to check the data before reading the effect.
 
 ## Design versus results
 
 When both a design and results are available, differences between them are findings in either direction:
 
-- The readout leads with a metric other than the declared primary.
+- The readout leads with a metric other than the declared primary, or a metric keeps its name but changes its definition.
+- The recommendation contradicts the decision rule the design wrote down.
 - The test stopped earlier or ran longer than planned, with no pre-committed rule covering it.
 - The analysed population, exclusions, or segments differ from the plan.
 - The unit of analysis differs from the unit of randomization.
-- A check the design promised (SRM, guardrail monitoring) has no evidence of having been run.
+- A check, arm, or guardrail the design promised is absent from the readout.
 - A guardrail crossed its threshold with no recorded response.
 - The analysis applied something sensible the design never mentioned (capping, a maturity window, an exclusion). Fine if disclosed; ask for it to be written into the plan next time.
+
+A change the conclusion leans on is a top-level finding even when it cannot be shown that it was made after seeing the data; one that does not affect the conclusion is a note.
 
 With no design at all, the reviewer cannot tell planned analysis from choices made after seeing the data. Say this once, as a finding sized to how much the decision depends on it, and list the assumptions inferred. A scrappy first test is not faulted for lacking a polished doc; a test carrying a large decision with its metric and stopping rule only in someone's memory is.
 

@@ -1,19 +1,19 @@
 # Rubric
 
-Seven dimensions of a test. In a review, grade each one that applies; in design help, treat the "Strong" column as the list of things the doc should settle.
+Seven dimensions of a test. In a review, mark each one that applies; in design help, treat the "Solid" column as the list of things the doc should settle.
 
-Grades are a map of where the test is strong and weak. They are not averaged and they do not set the verdict — findings do (see SKILL.md).
+Each dimension gets one of three marks. They are a map of where the test is strong and weak; the verdict comes from the findings (see SKILL.md), not from the marks.
 
-- **A** — specific, backed by evidence, would survive a skeptical stakeholder and a surprising result.
-- **B** — sound enough to support the decision, with gaps worth closing.
-- **C** — named and reasonable, but incomplete or generic; cannot carry the decision alone.
-- **D** — a label with little behind it; the team would be deciding from assumptions.
-- **F** — missing where the stage requires it, or wrong.
-- **n/a** — not expected at this stage (e.g. the readout row in a pre-launch review). Use this instead of F for things that are not due yet.
+- **Solid** — specific and backed by evidence; would survive a skeptical stakeholder.
+- **Gaps** — reasonable but incomplete; cannot carry the decision alone.
+- **Problem** — missing where the stage requires it, wrong, or the source of a top-level finding.
+- **n/a** — not expected at this stage.
+
+A finding at the top level (blocks launch / invalidates) always puts its dimension at **Problem**. Do not use letters, pluses, or in-between marks.
 
 ## Dimensions
 
-| Dimension | Weak (D/F) | Workable (C) | Strong (A/B) |
+| Dimension | Problem | Gaps | Solid |
 |---|---|---|---|
 | **Decision & hypothesis** | "Let's test X." No decision attached; nobody asked whether a test is needed. | Hypothesis and a measurable success criterion; the decision it informs is named. | Causal hypothesis with the expected mechanism; actions on win / loss / flat with an owner; a stated reason this needs an experiment rather than existing data, a prior test, or simply shipping a reversible change. |
 | **Comparison design** | Arms loosely described; unit of randomization unstated or mismatched with how the treatment is delivered. | Exact difference between arms stated; unit fits the treatment; assignment mechanism described. | One isolated difference (or a bundle acknowledged as a bundle); unit chosen with interference in mind (network effects, shared resources, the same user in both arms); eligibility and triggering defined; unit of analysis aligned with unit of randomization. |
@@ -31,6 +31,6 @@ When a test has features covered by `constrained-designs.md`, fold them into the
 |---|---|
 | Idea | Decision & hypothesis; a first guess at the arms, the unit, and the primary metric; a rough feasibility read on sample size. |
 | Design review | Everything except Readout & decision. |
-| Results review | Everything. Rows about planning are graded on whether the plan existed and was followed; if no design was available, grade what the results show and say what could not be assessed. |
+| Results review | Everything. Rows about planning are marked on whether the plan existed and was followed; if no design was available, mark what the results show and say what could not be assessed. |
 
-A doc that explicitly defers something with a named owner and deadline ("stopping rule to be agreed with the platform team before ramp to 50%") has addressed it; grade the deferral on whether it is credible.
+A doc that explicitly defers something with a named owner and deadline ("stopping rule to be agreed with the platform team before ramp to 50%") has addressed it; judge the deferral on whether it is credible.
