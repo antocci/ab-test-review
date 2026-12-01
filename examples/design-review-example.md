@@ -10,7 +10,7 @@ The doc said, in short: sessions are split 50/50; the primary metric is the shar
 
 ### Summary
 
-**Verdict:** not ready — as written, one visitor can see both versions, and this cannot be repaired after launch.
+**Verdict:** not ready — as written, one visitor can see both versions, and two weeks of traffic cannot answer the question the rollout depends on.
 **Why:** the split is by session while people return to a pricing page several times before paying. The planned sample also misses the paid-conversion sensitivity required for the rollout decision, and annual-plan share can rise while revenue falls.
 **Top fix:** randomize by user (account, or a persistent visitor ID before sign-up) and keep the assignment for the whole test.
 
