@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.1
+
+Statistical corrections contributed in #6, with wording tightened afterwards.
+
+- Fixed an arithmetic error in a worked example: at an 18% baseline and 4,100 per arm the detectable effect is about 2.4 pp, not 3.4 pp.
+- An interval and a p-value are compared only when they share the quantity, null value, sidedness, and method.
+- A proportion formula applied to a ratio-of-sums metric can err in either direction; power is reported as unverifiable when the variance inputs are missing.
+- With incomplete delivery, the effect of assignment and the effect of receiving the treatment are kept apart; comparing by receipt is a diagnostic only.
+- Example review: insufficient duration for the effect the decision depends on is a launch blocker, consistent with the skill's own rule.
+
 ## 1.3.0
 
 - New mode: consolidated review. On explicit request, several independent runs (or reviews the user brings) are merged into one, with every finding and number re-checked against the document. Never the default.
